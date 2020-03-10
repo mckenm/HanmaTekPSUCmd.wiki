@@ -15,12 +15,13 @@ There is a hidden to set varies features, its not documented at all.  Some I can
 
 Once you see "Addr" 001, you are in this menu.  Press White Power Button will cycle its menu selection.  While cycling, you should notice that M1 to M6 may lighted up, that mostly meant you can press it to change the value.
 
+Seems the only way to exit the menu is to power the unit off (Orange).  Values that set do seem retains.
 
 | Show| type|Def| Description|
 |---|---|--|--|
 Addr| int | 001| Device ID 
 Beep| On/Off | Off|Buzzer on/off
-O.U.R. |On/Off |On|???
+O.U.R. |On/Off |Off| Supply on, power on/off setting <p>(On - on, Off- Off, On/Off - last state, out=??on with pull??)
 PUL- |On/Off Val| OFF/0.500 | ??
 AC.F | 50/60 |50| AC cycle Hz
 C.Err|On/Off | ON |??
@@ -29,10 +30,6 @@ S. F.| ON/Off | ON| ??
 UoAo|Val/Val| 003/003|  M1/M2 up/down of 1st, M3/M4 up/down of 2nd
 otp?? 0tp ??| List val | 070 | Cycleing 070,80,90,100,110,120,130,140, OFF
 -S- | On/Off | ON | ????
-
-
-
-
 
 
 
