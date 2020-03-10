@@ -21,7 +21,7 @@ Seems the only way to exit the menu is to power the unit off (Orange).  Values t
 |---|---|--|--|
 Addr| int | 001| Device ID 
 Beep| On/Off | Off|Buzzer on/off
-O.U.R. |On/Off |Off| Supply on, power on/off setting <p>(On - on, Off- Off, On/Off - last state, out=??on with pull??)
+O.U.R. |On/Off |Off| Supply on, Output on/off setting <p>(On - on, Off- Off, On/Off - last state, out=??on with pull??)
 PUL- |On/Off Val| OFF/0.500 | ??
 AC.F | 50/60 |50| AC cycle Hz
 C.Err|On/Off | ON |??
