@@ -21,11 +21,11 @@ Seems the only way to exit the menu is to power the unit off (Orange).  Values t
 |---|---|--|--|
 Addr| int | 001| Device ID 
 Beep| On/Off | Off|Buzzer on/off
-O.U.R. |On/Off |Off| Supply on, Output on/off setting <p>(On - on, Off- Off, On/Off - last state, out=??on with pull??)
+O.U.R. |On/Off |Off| Supply on, Output on/off setting <p>(On - on, Off- Off, On/Off - last state, out=??on with pull??)/[it is the default state in which the outputs of the power supply should turn on at the press of the mechanical button (XFalko)]
 PUL- |On/Off Val| OFF/0.500 | ??
 AC.F | 50/60 |50| AC cycle Hz??  If I set to 60 in US, the volt it show/measure is higher 32V becomes 33.2V
 C.Err|On/Off | ON |??
-C.crc | ON/Off |ON| ??
+C.crc | ON/Off |ON|  firmware controls for the Serial/USB port
 S. F.| ON/Off | ON| ??
 UoAo|Val/Val| 003/003|  M1/M2 up/down of 1st, M3/M4 up/down of 2nd
 otp?? 0tp ??| List val | 070 | Cycleing 070,80,90,100,110,120,130,140, OFF
